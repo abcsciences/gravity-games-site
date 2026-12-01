@@ -1,0 +1,66 @@
+/* Gravity Games — shared legal/support styles */
+:root {
+  --ink: #15231c;
+  --muted: #4b5c54;
+  --paper: #f6f1e8;
+  --card: #fffdf8;
+  --line: #d9cfc0;
+  --accent: #1f6b4a;
+  --accent-ink: #0e3d29;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 18px/1.55 "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+}
+header, main, footer { width: min(44rem, calc(100% - 2.4rem)); margin: 0 auto; }
+header {
+  padding: 2.4rem 0 1.2rem;
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  display: inline-block;
+  font: 700 0.78rem/1 "Source Sans 3", "Avenir Next", "Segoe UI", sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+  text-decoration: none;
+}
+header h1 { margin: 0.55rem 0 0.35rem; font-size: 2rem; font-weight: 650; letter-spacing: -0.02em; }
+.lede { margin: 0; color: var(--muted); }
+nav.langs {
+  margin-top: 1rem;
+  font: 600 0.92rem/1 "Source Sans 3", "Avenir Next", "Segoe UI", sans-serif;
+}
+nav.langs a { color: var(--accent); text-decoration: none; margin-right: 1rem; }
+nav.langs a:hover, nav.page a:hover { text-decoration: underline; }
+nav.page {
+  margin: 1rem 0 0;
+  font: 500 0.95rem/1.4 "Source Sans 3", "Avenir Next", "Segoe UI", sans-serif;
+}
+nav.page a { color: var(--accent); margin-right: 1rem; text-decoration: none; }
+main { padding: 1.8rem 0 3rem; }
+section { margin: 0 0 2.6rem; }
+h2 { margin: 0 0 0.7rem; font-size: 1.25rem; }
+h3 { margin: 1.3rem 0 0.4rem; font-size: 1.05rem; }
+p, li { color: var(--ink); }
+p { margin: 0 0 0.85rem; }
+ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+li { margin: 0 0 0.35rem; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+}
+a { color: var(--accent); }
+.updated, footer {
+  font: 500 0.88rem/1.45 "Source Sans 3", "Avenir Next", "Segoe UI", sans-serif;
+  color: var(--muted);
+}
+footer { padding: 0 0 2.4rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+.zh { font-family: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "Songti TC", "PMingLiU", serif; }
+.en + .zh { margin-top: 3rem; padding-top: 2rem; border-top: 1px dashed var(--line); }
